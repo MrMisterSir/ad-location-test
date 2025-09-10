@@ -1,0 +1,11 @@
+Для удобства post.txt (взят из задания) лежит в той же папке, что и данная инструкция.
+
+
+Запускаем test.exe - API разворачивается на http://localhost:5000
+Для быстрой проверки работоспособности API я пользовался командами PowerShell 7:
+
+GET:
+Invoke-WebRequest -Uri "http://localhost:5000/Ad?location=/ru/msk"
+
+POST:
+Invoke-WebRequest -Uri "http://localhost:5000/ad/upload" -Method Post -Form @{file = Get-Item "post.txt"}
